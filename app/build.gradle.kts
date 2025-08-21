@@ -27,4 +27,7 @@ android {
 
 dependencies {
     implementation(project(":core"))
+    implementation(project(":features:body"))
+    implementation(project(":features:engine"))
+    implementation(project(":features:paint"))
 }

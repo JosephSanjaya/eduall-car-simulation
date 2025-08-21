@@ -1,0 +1,22 @@
+plugins {
+    alias(libs.plugins.sjy.lib)
+    alias(libs.plugins.sjy.compose)
+}
+
+android {
+    namespace = "com.eduall.carsimulation.engine"
+    defaultConfig {
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles("consumer-rules.pro")
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+}
